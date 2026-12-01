@@ -6,7 +6,9 @@
     "<1615067869.72171293.1737407394320.JavaMail.zimbra@gosl.gov.lc>",
     "<1739419503.759056.1737041920068@mail.yahoo.com>",
     "<1aad7543-2ef7-42af-9ec7-847fcfcd6a38@usaconsul.ru>",
+    "<1b3ff192fc334eb085338b65a3cb0cbc@mfa.bg>",
     "<33a018f0844b470a90634eff6478f7b0@DS0PR17MB6863.namprd17.prod.outlook.com>",
+    "<34245949-2959-46CB-8E55-7F3EB908DB50@aol.com>",
     "<485f43c62f7a0a7fac34dae256ee1661@algerianembassy.org>",
     "<67890e03.050a0220.8acb4.f1db.GMR@mx.google.com>",
     "<67890e41.050a0220.1eee7a.8a22.GMR@mx.google.com>",
@@ -47,10 +49,20 @@
     "<6b0b4db5.068b64f0.2963d4.2a1b.GMR@mx.google.com>",
     "<6b0b7f7a.45d46dd8.e7426.de15.GMR@mx.google.com>",
     "<6b0ba5fe.e5e70835.109a5a.a7a6.GMR@mx.google.com>",
+    "<6b0c9e7b.01ace033.1de0a1.a46e.GMR@mx.google.com>",
+    "<6b0c9ea8.9e2c1f7f.2b3bc6.be6e.GMR@mx.google.com>",
+    "<6b0c9ed5.41ae627f.3d80de.2af3.GMR@mx.google.com>",
+    "<6b0cdd89.154fc023.2fb08.f3de.GMR@mx.google.com>",
+    "<6b0d126b.20a7e27b.28924b.7696.GMR@mx.google.com>",
+    "<6b0e0040.8e93b71e.102ef.f9bd.GMR@mx.google.com>",
+    "<6b0e0f81.cb084e9a.d47fc.61da.GMR@mx.google.com>",
     "<74dacf86-ccb4-46cb-bb23-ec1fbb968fe0@usaconsul.ru>",
     "<7a899d526b16468d9406b711a4b788c4@DM6PR17MB3513.namprd17.prod.outlook.com>",
     "<7e60c899d48d488ea320b7d8380b8707@llv.li>",
+    "<BL0PR04MB453175310DE4DB1CB17556C59E4E2@BL0PR04MB4531.namprd04.prod.outlook.com>",
+    "<CAA+z8Lt4DN+EyEaU=9=y7e0Nw56pVrubjO=pru-sSsR7-jD8NA@mail.gmail.com>",
     "<CAERLdPGDdAOfC1hLgfnSSAHRGwq5+oZJWJoqxLbdyoCmPXYw3g@mail.gmail.com>",
+    "<CAF7Ti0eVY2_sXPmgrXvBkw7T9KKej3Ekmm=XvC9evCh17vqwrA@mail.gmail.com>",
     "<CAF_q5Hz8FoTJKJ9RJXv7XE_DS_ppeyhbrBZap_kabY4hedWNtQ@mail.gmail.com>",
     "<CAFjf5F53Avathwr_uW8=DmOU010TSoyUvtyasofuMWmQj+S40w@mail.gmail.com>",
     "<CAKOP1GNJbqcfawFyyV9zBhcrBzvbN=KFnBX9-4d0h0RUYv-TMw@mail.gmail.com>",
@@ -59,6 +71,7 @@
     "<E1xX4nO-000000049Iy-2cEa@mailfilter06.iadmail.ipage.com>",
     "<PH0PR12MB7790AB62240C1352CFB20C38EF1A2@PH0PR12MB7790.namprd12.prod.outlook.com>",
     "<PH6PR18MB020469AD59F681FE5FD07E5EC9AE412@PH6PR18MB020469.namprd18.prod.outlook.com>",
+    "<PH8PR04MB99432113DD5B86368D45F696A0E74E2@PH8PR04MB994321.namprd04.prod.outlook.com>",
     "<SA1PR22MB41471A6AD9F428E8687C36D3ECE62@SA1PR22MB4147.namprd22.prod.outlook.com>",
     "<VI0P192MB34988ADFA85F4652E2F2E159BB432@VI0P192MB3498.EURP192.PROD.OUTLOOK.COM>",
     "<b0462d52ae2f93a7b9c4203ba4ebb4c5@nigeriaembassyusa.org>",
@@ -155,7 +168,7 @@
       "code": "AO",
       "name": "Angola",
       "display": "Angola",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "visa.consular@angola.org",
@@ -198,9 +211,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-27T02:42:08+00:00",
+      "updated_at": "2026-12-01T04:44:52+00:00",
       "send_now": false
     },
     "AZ": {
@@ -408,7 +421,7 @@
       "code": "BG",
       "name": "Bulgaria",
       "display": "Bulgaria",
-      "status": "awaiting_reply",
+      "status": "needs_review",
       "candidate_emails": [
         {
           "email": "consulate@bulgaria-embassy.org",
@@ -455,10 +468,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "Embassy asked: Email us a copy of the particular travel document.",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:56:33+00:00",
-      "send_now": false
+      "updated_at": "2026-12-01T04:44:52+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "BH": {
       "code": "BH",
@@ -707,8 +721,16 @@
       "code": "BZ",
       "name": "Belize",
       "display": "Belize",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
+        {
+          "email": "immigration@immigration.gov.bz",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "visa@immigration.gov.bz",
+          "source": "embassy_redirect"
+        },
         {
           "email": "reception.usa@mfa.gov.bz",
           "source": "state.gov"
@@ -750,10 +772,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:54:14+00:00",
-      "send_now": false
+      "updated_at": "2026-12-01T04:44:52+00:00",
+      "send_now": true,
+      "reply_pending": false
     },
     "CD": {
       "code": "CD",
@@ -1091,7 +1114,7 @@
       "code": "EC",
       "name": "Ecuador",
       "display": "Ecuador",
-      "status": "awaiting_reply",
+      "status": "pr_open",
       "candidate_emails": [
         {
           "email": "eecuusa@cancilleria.gob.ec",
@@ -1117,11 +1140,20 @@
         }
       ],
       "searches": [],
-      "answer": null,
+      "answer": {
+        "visaRequirement": "E-Visa",
+        "duration": "",
+        "notes": "Visa applications are processed online via the official link. The required visa type depends on the intended activities in Ecuador.",
+        "evidence": "All visa applications are processed through the following link, and the type of visa you need depends on the activities you will be carrying out in Ecuador",
+        "confidence": 0.85,
+        "from_domain": "cancilleria.gob.ec",
+        "received_at": "2026-11-30T21:21:15+00:00"
+      },
       "review_reason": null,
-      "pr_url": null,
-      "updated_at": "2026-11-27T02:47:31+00:00",
-      "send_now": false
+      "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/87",
+      "updated_at": "2026-12-01T04:44:52+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "ER": {
       "code": "ER",
@@ -1506,13 +1538,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "grgencon.bos@mfa.gr",
+          "sent_at": "2026-12-01T05:13:23+00:00",
+          "message_id": "<179610195801.2385.1972712282955002340@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-27T02:52:10+00:00",
+      "updated_at": "2026-12-01T05:13:23+00:00",
       "send_now": false
     },
     "GW": {
@@ -1582,13 +1622,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "cgny@guyanaconsulatenewyork.org",
+          "sent_at": "2026-12-01T05:14:09+00:00",
+          "message_id": "<179610200375.2385.15279558836629983041@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-27T22:46:36+00:00",
+      "updated_at": "2026-12-01T05:14:09+00:00",
       "reply_pending": false,
       "send_now": false
     },
@@ -1739,13 +1787,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "Cg.boston@diplomatie.ht",
+          "sent_at": "2026-12-01T05:14:55+00:00",
+          "message_id": "<179610204943.2385.4366189991615254380@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-27T22:47:22+00:00",
+      "updated_at": "2026-12-01T05:14:55+00:00",
       "reply_pending": false,
       "send_now": false
     },
@@ -1819,13 +1875,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "info@jamaicanconsulateinLA.org",
+          "sent_at": "2026-12-01T05:15:41+00:00",
+          "message_id": "<179610209514.2385.11272886477790156625@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-28T21:46:37+00:00",
+      "updated_at": "2026-12-01T05:15:41+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -1980,14 +2044,14 @@
           "message_id": "<179598915893.2265.1604169164681419590@gmail.com>",
           "kind": "follow_up",
           "source": "gmail_sent",
-          "bounced": false
+          "bounced": true
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-29T21:53:24+00:00",
+      "updated_at": "2026-12-01T04:44:52+00:00",
       "send_now": false
     },
     "KP": {
@@ -2191,13 +2255,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "Info@liberiaconsulate-ny.com",
+          "sent_at": "2026-12-01T05:16:27+00:00",
+          "message_id": "<179610214111.2385.17888651890779162888@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-27T22:53:27+00:00",
+      "updated_at": "2026-12-01T05:16:27+00:00",
       "send_now": false
     },
     "LS": {
@@ -2907,6 +2979,14 @@
           "message_id": "<179598906750.2265.8772788370739693497@gmail.com>",
           "kind": "retry",
           "source": "state.gov",
+          "bounced": true
+        },
+        {
+          "email": "miamicongralpar@mre.gov.py",
+          "sent_at": "2026-12-01T05:10:20+00:00",
+          "message_id": "<179610181963.2385.12575007555811127436@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
           "bounced": false
         }
       ],
@@ -2914,7 +2994,7 @@
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-29T21:51:53+00:00",
+      "updated_at": "2026-12-01T05:10:20+00:00",
       "send_now": false
     },
     "RS": {
@@ -3035,6 +3115,14 @@
           "message_id": "<179598911325.2265.6355788178596865492@gmail.com>",
           "kind": "retry",
           "source": "state.gov",
+          "bounced": true
+        },
+        {
+          "email": "info@rwandaembassy.org",
+          "sent_at": "2026-12-01T05:11:06+00:00",
+          "message_id": "<179610182091.2385.2838054477614844543@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
           "bounced": false
         }
       ],
@@ -3042,7 +3130,7 @@
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-29T21:52:38+00:00",
+      "updated_at": "2026-12-01T05:11:06+00:00",
       "send_now": false
     },
     "SB": {
@@ -3098,7 +3186,7 @@
       "code": "SD",
       "name": "Sudan",
       "display": "Sudan",
-      "status": "awaiting_reply",
+      "status": "needs_review",
       "candidate_emails": [
         {
           "email": "consular@sudanembassy.org",
@@ -3129,10 +3217,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "Unclear reply (confidence 1.00): Please contact the Sudan Embassy in Washington at: sudanembassy.org",
       "pr_url": null,
-      "updated_at": "2026-11-29T21:58:44+00:00",
-      "send_now": false
+      "updated_at": "2026-12-01T04:44:52+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "SM": {
       "code": "SM",
@@ -3364,6 +3453,30 @@
       "status": "awaiting_reply",
       "candidate_emails": [
         {
+          "email": "natividade.almeida@mnec.gov.tl",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "almeidanatividade@yahoo.com",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "firstsecretary_USA@timorlesteembassy.org",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "admin@timorlesteembassy.org",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "info@timorlesteembassy.org",
+          "source": "embassy_redirect"
+        },
+        {
+          "email": "timor-leste-usa@timorlesteembassy.org",
+          "source": "embassy_redirect"
+        },
+        {
           "email": "ConSec@timorlesteembassy.org",
           "source": "state.gov"
         },
@@ -3388,14 +3501,23 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "natividade.almeida@mnec.gov.tl",
+          "sent_at": "2026-12-01T05:12:38+00:00",
+          "message_id": "<179610191233.2385.16053023531831151904@gmail.com>",
+          "kind": "retry",
+          "source": "embassy_redirect",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-25T17:38:45+00:00",
-      "send_now": false
+      "updated_at": "2026-12-01T05:12:38+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "TM": {
       "code": "TM",
@@ -3416,13 +3538,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "turkmenembassyus@verizon.net",
+          "sent_at": "2026-12-01T05:18:44+00:00",
+          "message_id": "<179610227847.2385.1424616310117090845@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:18:44+00:00",
+      "send_now": false
     },
     "TN": {
       "code": "TN",
@@ -3443,13 +3574,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "consular@tunisianembassy.org",
+          "sent_at": "2026-12-01T05:17:58+00:00",
+          "message_id": "<179610223275.2385.12715104977001509678@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:17:58+00:00",
+      "send_now": false
     },
     "TO": {
       "code": "TO",
@@ -3474,13 +3614,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "tongaconsnot@gmail.com",
+          "sent_at": "2026-12-01T05:17:12+00:00",
+          "message_id": "<179610218706.2385.283141925355712323@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:17:12+00:00",
+      "send_now": false
     },
     "TV": {
       "code": "TV",
@@ -3616,6 +3765,14 @@
           "message_id": "<179598920454.2265.10571908743916002671@gmail.com>",
           "kind": "retry",
           "source": "state.gov",
+          "bounced": true
+        },
+        {
+          "email": "mail@embsvg.com",
+          "sent_at": "2026-12-01T05:11:52+00:00",
+          "message_id": "<179610186662.2385.8930776426390829789@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
           "bounced": false
         }
       ],
@@ -3623,7 +3780,7 @@
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-29T21:54:10+00:00",
+      "updated_at": "2026-12-01T05:11:52+00:00",
       "send_now": false
     },
     "VE": {
@@ -3645,13 +3802,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "consnot@state.gov",
+          "sent_at": "2026-12-01T05:20:15+00:00",
+          "message_id": "<179610236989.2385.7020098232988119093@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:20:15+00:00",
+      "send_now": false
     },
     "VU": {
       "code": "VU",
@@ -3672,13 +3838,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "vanunmis@aol.com",
+          "sent_at": "2026-12-01T05:19:29+00:00",
+          "message_id": "<179610232417.2385.10012431722331922529@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:19:29+00:00",
+      "send_now": false
     },
     "WS": {
       "code": "WS",
@@ -3748,13 +3923,22 @@
           "kind": "initial",
           "source": "gmail_sent",
           "bounced": false
+        },
+        {
+          "email": "consular@zimembassydc.org",
+          "sent_at": "2026-12-01T05:21:01+00:00",
+          "message_id": "<179610241562.2385.2580748005159166947@gmail.com>",
+          "kind": "follow_up",
+          "source": "gmail_sent",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-01T05:21:01+00:00",
+      "send_now": false
     }
   }
 }
