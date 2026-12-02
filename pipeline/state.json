@@ -2,6 +2,7 @@
   "version": 1,
   "processed_message_ids": [
     "<00f201db6da9$d97362c0$8c5a2840$@serbiaembusa.org>",
+    "<06412ea3-33a9-47d0-af77-251a0ca37630@email.android.com>",
     "<11795eaffb384987a6054207d22b80ce@npra.gov.bh>",
     "<1615067869.72171293.1737407394320.JavaMail.zimbra@gosl.gov.lc>",
     "<1739419503.759056.1737041920068@mail.yahoo.com>",
@@ -56,6 +57,8 @@
     "<6b0d126b.20a7e27b.28924b.7696.GMR@mx.google.com>",
     "<6b0e0040.8e93b71e.102ef.f9bd.GMR@mx.google.com>",
     "<6b0e0f81.cb084e9a.d47fc.61da.GMR@mx.google.com>",
+    "<6b0faff6.f9fa01b2.19b86d.f012.GMR@mx.google.com>",
+    "<6b0fba7f.e0f9fde1.219e91.e0a9.GMR@mx.google.com>",
     "<74dacf86-ccb4-46cb-bb23-ec1fbb968fe0@usaconsul.ru>",
     "<7a899d526b16468d9406b711a4b788c4@DM6PR17MB3513.namprd17.prod.outlook.com>",
     "<7e60c899d48d488ea320b7d8380b8707@llv.li>",
@@ -73,6 +76,7 @@
     "<PH6PR18MB020469AD59F681FE5FD07E5EC9AE412@PH6PR18MB020469.namprd18.prod.outlook.com>",
     "<PH8PR04MB99432113DD5B86368D45F696A0E74E2@PH8PR04MB994321.namprd04.prod.outlook.com>",
     "<SA1PR22MB41471A6AD9F428E8687C36D3ECE62@SA1PR22MB4147.namprd22.prod.outlook.com>",
+    "<SA3PR19MB8258FA09186EDE754CB5A3F4A24D2@SA3PR19MB8258.namprd19.prod.outlook.com>",
     "<VI0P192MB34988ADFA85F4652E2F2E159BB432@VI0P192MB3498.EURP192.PROD.OUTLOOK.COM>",
     "<b0462d52ae2f93a7b9c4203ba4ebb4c5@nigeriaembassyusa.org>",
     "<cbec40d6c30743108875dd8837c57e55@mfa.kz>",
@@ -220,7 +224,7 @@
       "code": "AZ",
       "name": "Azerbaijan",
       "display": "Azerbaijan",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "consul@azembassy.us",
@@ -263,16 +267,16 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:52:41+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false
     },
     "BA": {
       "code": "BA",
       "name": "Bosnia and Herzegovina",
       "display": "Bosnia and Herzegovina",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "consularaffairs@bhembassy.org",
@@ -311,16 +315,16 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:55:47+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false
     },
     "BB": {
       "code": "BB",
       "name": "Barbados",
       "display": "Barbados",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "consnotbarbados@foreign.gov.bb",
@@ -363,9 +367,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:53:28+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false
     },
     "BF": {
@@ -1309,13 +1313,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "cg.portland@gov.fm",
+          "sent_at": "2026-12-02T12:44:08+00:00",
+          "message_id": "<179621540238.2255.932020847701542204@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-28T21:58:52+00:00",
+      "updated_at": "2026-12-02T12:44:08+00:00",
       "send_now": false
     },
     "GA": {
@@ -1637,7 +1649,7 @@
       "review_reason": null,
       "pr_url": null,
       "updated_at": "2026-12-01T05:14:09+00:00",
-      "reply_pending": false,
+      "reply_pending": true,
       "send_now": false
     },
     "HN": {
@@ -1836,7 +1848,7 @@
       "code": "JM",
       "name": "Jamaica",
       "display": "Jamaica",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "security@embassyofjamaica.org",
@@ -1882,14 +1894,14 @@
           "message_id": "<179610209514.2385.11272886477790156625@gmail.com>",
           "kind": "retry",
           "source": "state.gov",
-          "bounced": false
+          "bounced": true
         }
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:15:41+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -1933,7 +1945,7 @@
       "code": "KI",
       "name": "Kiribati",
       "display": "Kiribati",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "kimission.newyork@mfa.gov.ki",
@@ -1976,9 +1988,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:50:23+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -2228,7 +2240,7 @@
       "code": "LR",
       "name": "Liberia",
       "display": "Liberia",
-      "status": "awaiting_reply",
+      "status": "pr_open",
       "candidate_emails": [
         {
           "email": "consular@liberianembassyus.org",
@@ -2266,11 +2278,20 @@
         }
       ],
       "searches": [],
-      "answer": null,
+      "answer": {
+        "visaRequirement": "Visa required",
+        "duration": "",
+        "notes": "You may submit the application documents for review, and a final decision will be made after reviewing the documents and original Travel Document.",
+        "evidence": "Final decision regarding issuance of the visa will be determined upon review of the application documents and original Travel Document.",
+        "confidence": 0.9,
+        "from_domain": "liberiaconsulate-ny.com",
+        "received_at": "2026-12-01T19:04:40+00:00"
+      },
       "review_reason": null,
-      "pr_url": null,
-      "updated_at": "2026-12-01T05:16:27+00:00",
-      "send_now": false
+      "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/88",
+      "updated_at": "2026-12-02T12:30:25+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "LS": {
       "code": "LS",
@@ -2312,7 +2333,7 @@
       "code": "LY",
       "name": "Libya",
       "display": "Libya",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "Consular.sec@embassyoflibyadc.com",
@@ -2351,9 +2372,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:51:09+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false
     },
     "MC": {
@@ -2387,13 +2408,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "info@monaco-consulate.com",
+          "sent_at": "2026-12-02T12:44:53+00:00",
+          "message_id": "<179621544810.2255.16406958213456388564@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-28T21:59:38+00:00",
+      "updated_at": "2026-12-02T12:44:53+00:00",
       "send_now": false
     },
     "MG": {
@@ -2427,7 +2456,7 @@
       "code": "MH",
       "name": "Marshall Islands",
       "display": "Marshall Islands",
-      "status": "awaiting_reply",
+      "status": "needs_review",
       "candidate_emails": [
         {
           "email": "info@rmiembassyus.org",
@@ -2454,10 +2483,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "Unclear reply (confidence 0.90): The Embassy is copying in this email the Immigration office to provide further advice and assistance regarding your inquiry.",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:57:19+00:00",
-      "send_now": false
+      "updated_at": "2026-12-02T12:30:25+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "MK": {
       "code": "MK",
@@ -2582,13 +2612,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "sanfrancisco@mfa.gov.mn",
+          "sent_at": "2026-12-02T12:45:39+00:00",
+          "message_id": "<179621549388.2255.2957178564867492543@gmail.com>",
+          "kind": "retry",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-28T22:00:24+00:00",
+      "updated_at": "2026-12-02T12:45:39+00:00",
       "send_now": false
     },
     "MR": {
@@ -2622,38 +2660,56 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "mauritaniamission@gmail.com",
+          "sent_at": "2026-12-02T12:43:22+00:00",
+          "message_id": "<179621540110.2255.6598495725051489595@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-11-28T21:58:05+00:00",
+      "updated_at": "2026-12-02T12:43:22+00:00",
       "send_now": false
     },
     "MT": {
       "code": "MT",
       "name": "Malta",
       "display": "Malta",
-      "status": "queued",
+      "status": "awaiting_reply",
       "candidate_emails": [
         {
           "email": "maltaembassy.washington@gov.mt​",
           "source": "state.gov"
         }
       ],
-      "attempts": [],
+      "attempts": [
+        {
+          "email": "maltaembassy.washington@gov.mt​",
+          "sent_at": "2026-12-02T12:46:25+00:00",
+          "message_id": "<179621553960.2255.16826713698912762702@gmail.com>",
+          "kind": "initial",
+          "source": "state.gov",
+          "bounced": false
+        }
+      ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": null
+      "updated_at": "2026-12-02T12:46:25+00:00",
+      "send_now": false
     },
     "MV": {
       "code": "MV",
       "name": "Maldives",
       "display": "Maldives",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "pmny.mdv@foreign.gov.mv",
@@ -2692,9 +2748,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-28T21:51:55+00:00",
+      "updated_at": "2026-12-02T12:30:25+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -3131,7 +3187,8 @@
       "review_reason": null,
       "pr_url": null,
       "updated_at": "2026-12-01T05:11:06+00:00",
-      "send_now": false
+      "send_now": false,
+      "reply_pending": true
     },
     "SB": {
       "code": "SB",
@@ -3817,7 +3874,8 @@
       "review_reason": null,
       "pr_url": null,
       "updated_at": "2026-12-01T05:20:15+00:00",
-      "send_now": false
+      "send_now": false,
+      "reply_pending": true
     },
     "VU": {
       "code": "VU",
@@ -3938,7 +3996,8 @@
       "review_reason": null,
       "pr_url": null,
       "updated_at": "2026-12-01T05:21:01+00:00",
-      "send_now": false
+      "send_now": false,
+      "reply_pending": true
     }
   }
 }
