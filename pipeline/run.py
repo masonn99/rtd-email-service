@@ -103,6 +103,9 @@ def process_inbox(state: dict, countries: Countries, inbox: Inbox, api_key: str,
             for addr in reversed(new_addrs):
                 st.add_candidate(entry, addr, "embassy_redirect", first=True)
             entry["send_now"] = True
+            if entry["status"] == "exhausted":
+                entry["status"] = "awaiting_reply"
+                entry["review_reason"] = None
             events.append(f"{entry['name']}: redirected to {', '.join(new_addrs)}")
         elif cat in {"answer", "question", "redirect"}:
             entry["status"] = "needs_review"
@@ -133,13 +136,15 @@ def send_due(state: dict, countries: Countries, live: bool, max_sends: int, user
             if sends >= max_sends:
                 break
             if scheduler.out_of_attempts(entry):
-                entry["status"] = "exhausted"
-                entry["review_reason"] = f"No answer after {len(entry['attempts'])} emails"
-                entry["updated_at"] = st.iso(now)
-                events.append(f"{entry['name']}: exhausted after {len(entry['attempts'])} emails")
-                continue
-
-            rec = scheduler.next_untried(entry)
+                rec = scheduler.redirect_recipient(entry)
+                if not rec:
+                    entry["status"] = "exhausted"
+                    entry["review_reason"] = f"No answer after {len(entry['attempts'])} emails"
+                    entry["updated_at"] = st.iso(now)
+                    events.append(f"{entry['name']}: exhausted after {len(entry['attempts'])} emails")
+                    continue
+            else:
+                rec = scheduler.next_untried(entry)
             if not rec and scheduler.can_search(entry) and searches < MAX_SEARCHES_PER_RUN:
                 searches += 1
                 exclude = sorted(st.tried_emails(entry) | {c["email"].lower() for c in entry["candidate_emails"]})
@@ -248,6 +253,12 @@ def main(argv=None) -> int:
         data = travel_check.load_data(repo)
         covered = countries.covered_codes(data)
         added = st.sync_targets(state, countries, covered, now)
+        cleaned = st.clean_state(state)
+        if cleaned:
+            events.append(f"repaired malformed addresses for {', '.join(sorted(cleaned))}")
+        revived = st.revive_redirected(state, now)
+        if revived:
+            events.append(f"reopened exhausted countries with an unused embassy redirect: {', '.join(revived)}")
         if added:
             events.append(f"queued {len(added)} countries missing from data.json")
 

@@ -1092,7 +1092,7 @@
     "name": "Malta",
     "aliases": [],
     "emails": [
-      "maltaembassy.washington@gov.mt​"
+      "maltaembassy.washington@gov.mt"
     ]
   },
   {
@@ -1930,7 +1930,8 @@
     "name": "Uganda",
     "aliases": [],
     "emails": [
-      "washington@mofa.go.ug and info@ugandaembassyus.org"
+      "washington@mofa.go.ug",
+      "info@ugandaembassyus.org"
     ]
   },
   {

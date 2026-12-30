@@ -13,6 +13,7 @@ ATTACHMENT_PATH = REPO_ROOT / "emailService" / "RefugeeTravelDocument.pdf"
 # ── Policy ────────────────────────────────────────────────────────────────────
 RETRY_AFTER_DAYS = 3          # no reply after this long → try again
 MAX_ATTEMPTS = 3              # total emails per country before giving up
+REDIRECT_EXTRA_ATTEMPTS = 2   # extra emails allowed for an address an embassy redirected us to
 MAX_SENDS_PER_RUN = 15        # keep Gmail happy and avoid looking like spam
 SEND_DELAY_SECONDS = 45       # pause between emails
 MAX_SEARCHES_PER_RUN = 8      # Gemini + Google Search lookups per run (free tier is small)

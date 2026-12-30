@@ -8,10 +8,9 @@ import time
 from typing import Callable, Iterable, List, Optional
 
 from .config import GEMINI_PARSE_MODELS, GEMINI_RPM, GEMINI_SEARCH_MODEL, VISA_REQUIREMENTS
+from .state import clean_emails
 
 log = logging.getLogger(__name__)
-
-EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
 # Hints that a domain belongs to a government or diplomatic mission.
 OFFICIAL_HINTS = ("gov", "gob", "gouv", "mfa", "mofa", "mae", "mrree", "mre", "minrel", "embassy",
@@ -153,7 +152,7 @@ def normalize_parsed(p: dict) -> dict:
         p["confidence"] = max(0.0, min(1.0, float(p.get("confidence", 0))))
     except (TypeError, ValueError):
         p["confidence"] = 0.0
-    p["redirect_emails"] = [e for e in p.get("redirect_emails") or [] if EMAIL_RE.fullmatch(e.strip())]
+    p["redirect_emails"] = [e for raw in p.get("redirect_emails") or [] for e in clean_emails(raw)]
     return p
 
 
@@ -189,8 +188,8 @@ def select_emails(
     grounded = " ".join(grounded_segments).lower()
     skip = {e.lower() for e in exclude}
     out: List[str] = []
-    for raw in EMAIL_RE.findall(text):
-        addr = raw.strip(".").lower()
+    for raw in clean_emails(text):
+        addr = raw.lower()
         if addr in skip or addr in out:
             continue
         domain = addr.split("@", 1)[1]

@@ -326,6 +326,72 @@ class GeminiPacing(unittest.TestCase):
         self.assertEqual([c["model"] for c in calls], self.llm.GEMINI_PARSE_MODELS[:2])
 
 
+class EmailCleaning(unittest.TestCase):
+    def test_strips_invisible_characters(self):
+        self.assertEqual(st.clean_emails("maltaembassy.washington@gov.mt\u200b"), ["maltaembassy.washington@gov.mt"])
+        self.assertEqual(st.clean_emails("\ufeffa@b.org\u00a0"), ["a@b.org"])
+
+    def test_splits_joined_addresses(self):
+        self.assertEqual(st.clean_emails("washington@mofa.go.ug and info@ugandaembassyus.org"),
+                         ["washington@mofa.go.ug", "info@ugandaembassyus.org"])
+
+    def test_no_dirty_addresses_in_countries_json(self):
+        for c in C.items:
+            for e in c.get("emails", []):
+                self.assertEqual(st.clean_emails(e), [e], c["code"])
+
+    def test_clean_state_retries_address_that_was_malformed(self):
+        bad = "x@gov.mt\u200b"
+        e = entry("MT", [attempt(bad, 28), attempt(bad, 1, kind="follow_up")], candidates=[bad])
+        s = {"countries": {"MT": e}}
+        self.assertEqual(st.clean_state(s), ["MT"])
+        self.assertEqual(e["candidate_emails"][0]["email"], "x@gov.mt")
+        self.assertTrue(all(a["bounced"] for a in e["attempts"]))
+        self.assertTrue(scheduler.is_due(e, NOW))
+        self.assertEqual(scheduler.next_untried(e), ("x@gov.mt", "retry", "state.gov"))
+        self.assertEqual(scheduler.counted_attempts(e), 0)  # neither email could have arrived
+        self.assertEqual(st.clean_state(s), [])  # idempotent
+
+    def test_add_candidate_cleans(self):
+        e = entry(candidates=[])
+        st.add_candidate(e, "new@gov.mv\u200b", "embassy_redirect", first=True)
+        self.assertEqual(e["candidate_emails"][0]["email"], "new@gov.mv")
+
+
+class Redirects(unittest.TestCase):
+    def _exhausted_with_redirect(self, n=3):
+        e = entry("RW", [attempt("old@rw.org", 10 - i) for i in range(n)], status="exhausted", candidates=["old@rw.org"])
+        st.add_candidate(e, "new@gov.rw", "embassy_redirect", first=True)
+        e["send_now"] = True
+        return e
+
+    def test_redirect_after_last_attempt_still_gets_emailed(self):
+        e = self._exhausted_with_redirect()
+        e["status"] = "awaiting_reply"
+        self.assertTrue(scheduler.out_of_attempts(e))
+        self.assertEqual(scheduler.redirect_recipient(e), ("new@gov.rw", "retry", "embassy_redirect"))
+
+    def test_redirect_gets_one_follow_up_then_stops(self):
+        e = self._exhausted_with_redirect()
+        e["attempts"].append({**attempt("new@gov.rw", 4, kind="retry"), "source": "embassy_redirect"})
+        self.assertEqual(scheduler.redirect_recipient(e)[1:], ("follow_up", "embassy_redirect"))
+        e["attempts"].append({**attempt("new@gov.rw", 0, kind="follow_up"), "source": "embassy_redirect"})
+        self.assertIsNone(scheduler.redirect_recipient(e))
+
+    def test_plain_follow_up_does_not_bypass_cap(self):
+        e = entry("AO", [attempt("a@x.org", 9), attempt("b@x.org", 6), attempt("c@x.org", 3)])
+        self.assertIsNone(scheduler.redirect_recipient(e))
+
+    def test_revive_reopens_exhausted_with_unused_redirect(self):
+        e = self._exhausted_with_redirect()
+        done = entry("AO", [attempt("a@x.org", 9)] * 3, status="exhausted")
+        s = {"countries": {"RW": e, "AO": done}}
+        self.assertEqual(st.revive_redirected(s, NOW), ["RW"])
+        self.assertEqual(e["status"], "awaiting_reply")
+        self.assertTrue(scheduler.is_due(e, NOW))
+        self.assertEqual(done["status"], "exhausted")
+
+
 class ParseDateTests(unittest.TestCase):
     def test_minus_zero_offset_is_aware(self):
         # "-0000" makes parsedate_to_datetime return a naive datetime
