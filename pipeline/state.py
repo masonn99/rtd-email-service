@@ -19,14 +19,60 @@ import json
 import os
 import re
 import tempfile
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from .config import EXCLUDED_CODES, STATE_PATH
+from .config import EXCLUDED_CODES, MAX_ATTEMPTS, REDIRECT_EXTRA_ATTEMPTS, STATE_PATH
 from .countries import Countries
 
 ACTIVE = {"queued", "awaiting_reply"}
+
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+
+def clean_emails(raw: str) -> List[str]:
+    """Pull real addresses out of scraped text.
+
+    Drops invisible characters (zero-width spaces, BOMs, soft hyphens, non-breaking
+    spaces) that come along when copying from web pages, and splits strings like
+    "a@x.org and b@y.org" into separate addresses.
+    """
+    text = "".join(" " if ch.isspace() else ch for ch in raw if unicodedata.category(ch) != "Cf")
+    out: List[str] = []
+    for m in EMAIL_RE.findall(text):
+        addr = m.strip(".")
+        if addr.lower() not in {a.lower() for a in out}:
+            out.append(addr)
+    return out
+
+
+def clean_state(state: dict) -> List[str]:
+    """Repair addresses saved before clean_emails existed. Returns affected codes.
+
+    An attempt sent to a malformed address never reached the embassy, so it is
+    marked bounced; the cleaned address then counts as untried and is retried.
+    """
+    changed = []
+    for code, entry in state["countries"].items():
+        dirty = False
+        cands = []
+        for c in entry["candidate_emails"]:
+            fixed = clean_emails(c["email"])
+            dirty |= fixed != [c["email"]]
+            for e in fixed:
+                if e.lower() not in {x["email"].lower() for x in cands}:
+                    cands.append({**c, "email": e})
+        entry["candidate_emails"] = cands
+        for a in entry["attempts"]:
+            if clean_emails(a["email"]) != [a["email"]] and not a.get("bounced"):
+                a["bounced"] = True
+                a["invalid_address"] = True
+                dirty = True
+        if dirty:
+            changed.append(code)
+    return changed
 
 
 def now_utc() -> datetime:
@@ -59,6 +105,28 @@ def save(state: dict, path: Path = STATE_PATH) -> None:
     os.replace(tmp, path)
 
 
+def revive_redirected(state: dict, now: datetime) -> List[str]:
+    """Reopen exhausted countries whose embassy gave an address we never emailed.
+
+    Before redirects got their own budget, a redirect arriving on the 3rd email
+    was dropped and the country marked exhausted. Returns the codes reopened.
+    """
+    revived = []
+    for code, entry in state["countries"].items():
+        counted = sum(1 for a in entry["attempts"] if not a.get("invalid_address"))
+        if entry["status"] != "exhausted" or counted >= MAX_ATTEMPTS + REDIRECT_EXTRA_ATTEMPTS:
+            continue
+        skip = tried_emails(entry) | bounced_emails(entry)
+        if any(c["source"] == "embassy_redirect" and c["email"].lower() not in skip
+               for c in entry["candidate_emails"]):
+            entry["status"] = "awaiting_reply"
+            entry["review_reason"] = None
+            entry["send_now"] = True
+            entry["updated_at"] = iso(now)
+            revived.append(code)
+    return sorted(revived)
+
+
 def new_entry(code: str, countries: Countries) -> dict:
     c = countries.by_code[code]
     return {
@@ -66,7 +134,8 @@ def new_entry(code: str, countries: Countries) -> dict:
         "name": c["name"],
         "display": countries.display(code),
         "status": "queued",
-        "candidate_emails": [{"email": e, "source": "state.gov"} for e in c.get("emails", [])],
+        "candidate_emails": [{"email": e, "source": "state.gov"}
+                             for raw in c.get("emails", []) for e in clean_emails(raw)],
         "attempts": [],
         "searches": [],
         "answer": None,
@@ -151,6 +220,10 @@ def bounced_emails(entry: dict) -> set:
 
 def add_candidate(entry: dict, email: str, source: str, first: bool = False) -> bool:
     """Add a known address. first=True (embassy told us to use it) moves it to the front."""
+    cleaned = clean_emails(email)
+    if len(cleaned) != 1:
+        return False
+    email = cleaned[0]
     existing = [c for c in entry["candidate_emails"] if c["email"].lower() == email.lower()]
     if existing and not first:
         return False

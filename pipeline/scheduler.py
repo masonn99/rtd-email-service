@@ -4,7 +4,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 from typing import Optional, Tuple
 
-from .config import MAX_ATTEMPTS, MAX_SEARCHES_PER_COUNTRY, RETRY_AFTER_DAYS
+from .config import MAX_ATTEMPTS, MAX_SEARCHES_PER_COUNTRY, REDIRECT_EXTRA_ATTEMPTS, RETRY_AFTER_DAYS
 from .state import ACTIVE, bounced_emails, parse_dt, tried_emails
 
 Recipient = Tuple[str, str, str]  # (email, kind, source); kind: initial | retry | follow_up
@@ -22,8 +22,13 @@ def is_due(entry: dict, now: datetime) -> bool:
     return now - parse_dt(last["sent_at"]) >= timedelta(days=RETRY_AFTER_DAYS)
 
 
+def counted_attempts(entry: dict) -> int:
+    """Emails that could have reached someone (sends to malformed addresses don't count)."""
+    return sum(1 for a in entry["attempts"] if not a.get("invalid_address"))
+
+
 def out_of_attempts(entry: dict) -> bool:
-    return len(entry["attempts"]) >= MAX_ATTEMPTS
+    return counted_attempts(entry) >= MAX_ATTEMPTS
 
 
 def next_untried(entry: dict) -> Optional[Recipient]:
@@ -46,6 +51,23 @@ def follow_up(entry: dict) -> Optional[Recipient]:
             for x in entry["attempts"]
         )
         return None if already else (a["email"], "follow_up", a["source"])
+    return None
+
+
+def redirect_recipient(entry: dict) -> Optional[Recipient]:
+    """Next email for an embassy-supplied address, even once MAX_ATTEMPTS is used up.
+
+    An embassy pointing us at a new address is real progress, so it gets its own
+    small budget (first email plus one follow-up) instead of being cut off.
+    """
+    if counted_attempts(entry) >= MAX_ATTEMPTS + REDIRECT_EXTRA_ATTEMPTS:
+        return None
+    rec = next_untried(entry)
+    if rec and rec[2] == "embassy_redirect":
+        return rec
+    rec = follow_up(entry)
+    if rec and rec[2] == "embassy_redirect":
+        return rec
     return None
 
 
