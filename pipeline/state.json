@@ -4,6 +4,7 @@
     "<00f201db6da9$d97362c0$8c5a2840$@serbiaembusa.org>",
     "<06412ea3-33a9-47d0-af77-251a0ca37630@email.android.com>",
     "<11795eaffb384987a6054207d22b80ce@npra.gov.bh>",
+    "<1464330766.977354.1796312672645.JavaMail.zimbra@mfa.gr>",
     "<1615067869.72171293.1737407394320.JavaMail.zimbra@gosl.gov.lc>",
     "<1739419503.759056.1737041920068@mail.yahoo.com>",
     "<1aad7543-2ef7-42af-9ec7-847fcfcd6a38@usaconsul.ru>",
@@ -59,6 +60,9 @@
     "<6b0e0f81.cb084e9a.d47fc.61da.GMR@mx.google.com>",
     "<6b0faff6.f9fa01b2.19b86d.f012.GMR@mx.google.com>",
     "<6b0fba7f.e0f9fde1.219e91.e0a9.GMR@mx.google.com>",
+    "<6b10bf4a.ca11d04e.1fde2a.427b.GMR@mx.google.com>",
+    "<6b11310d.022201a9.11705e.5d03.GMR@mx.google.com>",
+    "<6b127fcf.06c8d492.325a08.3bbd.GMR@mx.google.com>",
     "<74dacf86-ccb4-46cb-bb23-ec1fbb968fe0@usaconsul.ru>",
     "<7a899d526b16468d9406b711a4b788c4@DM6PR17MB3513.namprd17.prod.outlook.com>",
     "<7e60c899d48d488ea320b7d8380b8707@llv.li>",
@@ -68,18 +72,25 @@
     "<CAF7Ti0eVY2_sXPmgrXvBkw7T9KKej3Ekmm=XvC9evCh17vqwrA@mail.gmail.com>",
     "<CAF_q5Hz8FoTJKJ9RJXv7XE_DS_ppeyhbrBZap_kabY4hedWNtQ@mail.gmail.com>",
     "<CAFjf5F53Avathwr_uW8=DmOU010TSoyUvtyasofuMWmQj+S40w@mail.gmail.com>",
+    "<CAJH7drRoxV3h1q6+G1oSNxkvjOcWwSY+=1WowprKTTtRMp4qoA@mail.gmail.com>",
     "<CAKOP1GNJbqcfawFyyV9zBhcrBzvbN=KFnBX9-4d0h0RUYv-TMw@mail.gmail.com>",
+    "<CANdbxxW-6S252oU4jDHReHHwc8QSBG2-sYZSP3t4BDHw5ajS+g@mail.gmail.com>",
     "<CAPEG7WugoR93h+n3ve7_LXVKWr6g5H=kH5N7Rget8=ZPA5C5sQ@mail.gmail.com>",
     "<DB3P192MB212921BE321519D356BE3AF2B8E12@DB3P192MB2129.EURP192.PROD.OUTLOOK.COM>",
     "<E1xX4nO-000000049Iy-2cEa@mailfilter06.iadmail.ipage.com>",
+    "<LO0P123MB418837F61674850800AC35209C562@LO0P123MB4188.GBRP123.PROD.OUTLOOK.COM>",
+    "<MW4PR14MB590582A78E04E0B7AEEB5965B34D2@MW4PR14MB5905.namprd14.prod.outlook.com>",
     "<PH0PR12MB7790AB62240C1352CFB20C38EF1A2@PH0PR12MB7790.namprd12.prod.outlook.com>",
     "<PH6PR18MB020469AD59F681FE5FD07E5EC9AE412@PH6PR18MB020469.namprd18.prod.outlook.com>",
     "<PH8PR04MB99432113DD5B86368D45F696A0E74E2@PH8PR04MB994321.namprd04.prod.outlook.com>",
     "<SA1PR22MB41471A6AD9F428E8687C36D3ECE62@SA1PR22MB4147.namprd22.prod.outlook.com>",
     "<SA3PR19MB8258FA09186EDE754CB5A3F4A24D2@SA3PR19MB8258.namprd19.prod.outlook.com>",
+    "<SI2PR03MB6486380FC55F3EA70FB5A010DB4B2@SI2PR03MB6486.apcprd03.prod.outlook.com>",
     "<VI0P192MB34988ADFA85F4652E2F2E159BB432@VI0P192MB3498.EURP192.PROD.OUTLOOK.COM>",
+    "<a7cffae99ab24af3a6c13b46d1039219@DM8PR09MB7159.namprd09.prod.outlook.com>",
     "<b0462d52ae2f93a7b9c4203ba4ebb4c5@nigeriaembassyusa.org>",
     "<cbec40d6c30743108875dd8837c57e55@mfa.kz>",
+    "<cda08b7fdd8d4f279286128bcc720479@mre.gov.py>",
     "<e2ccac3f921c4d648ba67908c648de34@mrree.gub.uy>"
   ],
   "countries": {
@@ -324,7 +335,7 @@
       "code": "BB",
       "name": "Barbados",
       "display": "Barbados",
-      "status": "exhausted",
+      "status": "needs_review",
       "candidate_emails": [
         {
           "email": "consnotbarbados@foreign.gov.bb",
@@ -367,10 +378,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": "No answer after 3 emails",
+      "review_reason": "Embassy asked: Where was the Refugee born?",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:30:25+00:00",
-      "send_now": false
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "BF": {
       "code": "BF",
@@ -1118,7 +1130,7 @@
       "code": "EC",
       "name": "Ecuador",
       "display": "Ecuador",
-      "status": "pr_open",
+      "status": "done",
       "candidate_emails": [
         {
           "email": "eecuusa@cancilleria.gob.ec",
@@ -1155,7 +1167,7 @@
       },
       "review_reason": null,
       "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/87",
-      "updated_at": "2026-12-01T04:44:52+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -1278,7 +1290,7 @@
       "code": "FM",
       "name": "Micronesia, Federated States of",
       "display": "the Federated States of Micronesia",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "dcmission@fsmembassy.fm",
@@ -1325,9 +1337,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:44:08+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "GA": {
@@ -1495,7 +1507,7 @@
       "code": "GR",
       "name": "Greece",
       "display": "Greece",
-      "status": "awaiting_reply",
+      "status": "needs_review",
       "candidate_emails": [
         {
           "email": "grcon.was@mfa.gr",
@@ -1562,10 +1574,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "Embassy asked: What state do you live in and which country has your passport been issued by?",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:13:23+00:00",
-      "send_now": false
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "GW": {
       "code": "GW",
@@ -1607,7 +1620,7 @@
       "code": "GY",
       "name": "Guyana",
       "display": "Guyana",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "guyanaembassydc@verizon.net",
@@ -1646,17 +1659,17 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:14:09+00:00",
-      "reply_pending": true,
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "reply_pending": false,
       "send_now": false
     },
     "HN": {
       "code": "HN",
       "name": "Honduras",
       "display": "Honduras",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "info@wadchn.com",
@@ -1743,16 +1756,16 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-29T21:48:05+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "HT": {
       "code": "HT",
       "name": "Haiti",
       "display": "Haiti",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "cons.wash@diplomatie.ht",
@@ -1811,9 +1824,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:14:55+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "reply_pending": false,
       "send_now": false
     },
@@ -2240,7 +2253,7 @@
       "code": "LR",
       "name": "Liberia",
       "display": "Liberia",
-      "status": "pr_open",
+      "status": "done",
       "candidate_emails": [
         {
           "email": "consular@liberianembassyus.org",
@@ -2289,7 +2302,7 @@
       },
       "review_reason": null,
       "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/88",
-      "updated_at": "2026-12-02T12:30:25+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -2381,7 +2394,7 @@
       "code": "MC",
       "name": "Monaco",
       "display": "Monaco",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "embassy@monacodc.org",
@@ -2420,9 +2433,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:44:53+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "MG": {
@@ -2493,7 +2506,7 @@
       "code": "MK",
       "name": "North Macedonia",
       "display": "North Macedonia",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "cg.newyork@mfa.gov.mk",
@@ -2540,9 +2553,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-29T21:49:36+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "reply_pending": false,
       "send_now": false
     },
@@ -2577,7 +2590,7 @@
       "code": "MN",
       "name": "Mongolia",
       "display": "Mongolia",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "monconsul@mongolianembassy.us",
@@ -2624,16 +2637,16 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:45:39+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "MR": {
       "code": "MR",
       "name": "Mauritania",
       "display": "Mauritania",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "ambarimwash@gmail.com",
@@ -2672,9 +2685,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:43:22+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "MT": {
@@ -2696,13 +2709,21 @@
           "kind": "initial",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "maltaembassy.washington@gov.mt​",
+          "sent_at": "2026-12-30T10:32:32+00:00",
+          "message_id": "<179862675061.2883.11782430239665811451@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-12-02T12:46:25+00:00",
+      "updated_at": "2026-12-30T10:32:32+00:00",
       "send_now": false
     },
     "MV": {
@@ -2711,6 +2732,10 @@
       "display": "Maldives",
       "status": "exhausted",
       "candidate_emails": [
+        {
+          "email": "WashingtonInfo@foreign.gov.mv",
+          "source": "embassy_redirect"
+        },
         {
           "email": "pmny.mdv@foreign.gov.mv",
           "source": "embassy_redirect"
@@ -2750,8 +2775,8 @@
       "answer": null,
       "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-02T12:30:25+00:00",
-      "send_now": false,
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "send_now": true,
       "reply_pending": false
     },
     "MW": {
@@ -3001,7 +3026,7 @@
       "code": "PY",
       "name": "Paraguay",
       "display": "Paraguay",
-      "status": "awaiting_reply",
+      "status": "pr_open",
       "candidate_emails": [
         {
           "email": "eeuuembaparsc@mre.gov.py",
@@ -3047,11 +3072,20 @@
         }
       ],
       "searches": [],
-      "answer": null,
+      "answer": {
+        "visaRequirement": "Visa required",
+        "duration": "",
+        "notes": "The consulate stated that individuals with Algerian nationality require a visa to enter Paraguay regardless of which country issued their travel document.",
+        "evidence": "Regarding your inquiry, please be advised that individuals with Algerian nationality are required to have a visa to enter Paraguay, regardless of the country that issued their travel document.",
+        "confidence": 0.9,
+        "from_domain": "mre.gov.py",
+        "received_at": "2026-12-02T15:07:15+00:00"
+      },
       "review_reason": null,
-      "pr_url": null,
-      "updated_at": "2026-12-01T05:10:20+00:00",
-      "send_now": false
+      "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/90",
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "send_now": false,
+      "reply_pending": false
     },
     "RS": {
       "code": "RS",
@@ -3145,8 +3179,12 @@
       "code": "RW",
       "name": "Rwanda",
       "display": "Rwanda",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
+        {
+          "email": "ambawashington@minaffet.gov.rw",
+          "source": "embassy_redirect"
+        },
         {
           "email": "info@rwandaembassy.org",
           "source": "state.gov"
@@ -3184,11 +3222,11 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:11:06+00:00",
-      "send_now": false,
-      "reply_pending": true
+      "updated_at": "2026-12-30T10:23:47+00:00",
+      "send_now": true,
+      "reply_pending": false
     },
     "SB": {
       "code": "SB",
@@ -3320,7 +3358,7 @@
       "code": "SO",
       "name": "Somalia",
       "display": "Somalia",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "info@somaliembassydc.net",
@@ -3359,9 +3397,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-11-29T21:57:13+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "SR": {
@@ -3507,7 +3545,7 @@
       "code": "TL",
       "name": "Timor-Leste",
       "display": "Timor-Leste",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "natividade.almeida@mnec.gov.tl",
@@ -3570,9 +3608,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:12:38+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false,
       "reply_pending": false
     },
@@ -3679,13 +3717,21 @@
           "kind": "retry",
           "source": "state.gov",
           "bounced": false
+        },
+        {
+          "email": "tongaconsnot@gmail.com",
+          "sent_at": "2026-12-30T10:33:19+00:00",
+          "message_id": "<179862675280.2883.7457213879623714391@gmail.com>",
+          "kind": "follow_up",
+          "source": "state.gov",
+          "bounced": false
         }
       ],
       "searches": [],
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-12-01T05:17:12+00:00",
+      "updated_at": "2026-12-30T10:33:19+00:00",
       "send_now": false
     },
     "TV": {
@@ -3796,7 +3842,7 @@
       "code": "VC",
       "name": "Saint Vincent and the Grenadines",
       "display": "Saint Vincent and the Grenadines",
-      "status": "awaiting_reply",
+      "status": "exhausted",
       "candidate_emails": [
         {
           "email": "mail@embsvg.com",
@@ -3835,9 +3881,9 @@
       ],
       "searches": [],
       "answer": null,
-      "review_reason": null,
+      "review_reason": "No answer after 3 emails",
       "pr_url": null,
-      "updated_at": "2026-12-01T05:11:52+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false
     },
     "VE": {
@@ -3873,9 +3919,9 @@
       "answer": null,
       "review_reason": null,
       "pr_url": null,
-      "updated_at": "2026-12-01T05:20:15+00:00",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false,
-      "reply_pending": true
+      "reply_pending": false
     },
     "VU": {
       "code": "VU",
@@ -3966,7 +4012,7 @@
       "code": "ZW",
       "name": "Zimbabwe",
       "display": "Zimbabwe",
-      "status": "awaiting_reply",
+      "status": "pr_open",
       "candidate_emails": [
         {
           "email": "consular@zimembassydc.org",
@@ -3992,12 +4038,20 @@
         }
       ],
       "searches": [],
-      "answer": null,
+      "answer": {
+        "visaRequirement": "E-Visa",
+        "duration": "",
+        "notes": "Zimbabwe accepts the US Refugee Travel Document for entry, but a visa must be applied for online prior to travel.",
+        "evidence": "You may apply online at https://www.evisa.gov.zw/app/index.html#/sign-in.",
+        "confidence": 1.0,
+        "from_domain": "zimembassydc.org",
+        "received_at": "2026-12-01T16:20:56+00:00"
+      },
       "review_reason": null,
-      "pr_url": null,
-      "updated_at": "2026-12-01T05:21:01+00:00",
+      "pr_url": "https://github.com/masonn99/rtd-travel-check/pull/90",
+      "updated_at": "2026-12-30T10:23:47+00:00",
       "send_now": false,
-      "reply_pending": true
+      "reply_pending": false
     }
   }
 }
